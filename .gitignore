@@ -1,0 +1,7 @@
+# 截圖可隨時重拍，太大不進版控
+screenshots/
+# 機密
+secrets.txt
+.DS_Store
+__pycache__/
+*.pyc
