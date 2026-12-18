@@ -1,8 +1,9 @@
 # Ender's Echo 流派調查
 
-最後調查時間：2026-11-27
+最後調查時間：2026-12-18（網路文章）
+排行榜第一手資料：2026-11-27（已超過 14 天，下次連上平板要重抽晉級線附近玩家的 Battle Record）
 
-> 注意：網路上找不到 2026 年 10–11 月專門針對 Ender's Echo 的完整配裝文章，以下為 2026 年 1–9 月的指南整理，可能落後最新版本 1–3 個月。
+> 注意：2026-12-18 再查一次，網路上仍然找不到 2026 年 10–12 月專門寫 Ender's Echo 技能或配裝的文章。英文來源最新是 mTurboGamer 2026-09 上旬的更新，早於 5.4.0 改版（約 2026-11-12）；Game8 日文版 2026-12-14 有更新，但技能段落沒提雙生，實際改動日期不明。
 
 ## ★ 第一手資料：遊戲內 Ender's Echo 排行榜（2026-11-27，Elite III 第 103 組前三名）
 這是最即時、最可信的流派來源，優先於網路文章。
@@ -43,18 +44,51 @@
 - 有 2 人仍然戴 Voidwaker Emblem，不是 Judgment Necklace。
 - Twinborn Destroyer（Drone 的進化）是技能中傷害最高的。
 
+> ⚠ 名稱待確認（2026-12-18 發現）：上面表格用英文寫「Twinborn Destroyer 11–17%」，但遊戲介面是繁中，第 19 名的戰鬥記錄寫的是「**破滅新生** 10%」，而且沒有出現「雙生毀滅者」。遊戲內配件說明（assets.md）寫的是「雙生無人機 → **雙生毀滅者**」；Game8 把雙絕槍的最終進化技寫成「破滅新星」（Havoc Nova）。所以「破滅新生」很可能是**雙絕槍自己的進化技**，不是無人機。若是這樣，11–17% 那一欄可能是雙絕槍技能，無人機在排行榜上的實際占比還不知道。下次看 Battle Record → Total Damage 時，確認「破滅新生」和「雙生毀滅者」是不是分開兩行、各是什麼圖示。
+
 ## 網路文章結論摘要
 - **武器**：Twin Lance - Starforged Havoc 是公認最強武器（Havoc 刺擊在低血量時最高約 23 倍攻擊，滿血約 11.5 倍）。
 - **Starforged Havoc 升級順序**（mTurboGamer 兩篇一致）：武器 E1 → V2 → 腰帶 Stardust Sash E3 → 鞋子 → 手套／項鍊。Astral Forge 可逆，Cosmic Cast 不可逆。Chaos Fusion 在 AF 總等級 3 解鎖。
 - **異星神煉（Xeno Transmute）**（mTurboGamer 2026-08-03／09-07 更新，https://mturbogamer.com/2026/08/survivor-io-xeno-transmute/ ）：SS 裝在神鑄 **E4 V4** 後解鎖（遊戲內只顯示「暫未解鎖」，條件**未證實**）；每件最高 13 級，滿級共 60 顆神煉核心（Transmute Core）。武器技能「Valiant Rush」召喚 3 個衝鋒單位。打 Boss（Ender's Echo）建議用力場命中觸發，擊殺 100 隻觸發在 Boss 戰效果差；7 級解鎖無人機命中觸發。建議先停在 1 級。神煉核心來源：萬能兌換 神器核心1＋5000 鑽 = 1 顆（每月 6 次，Clashiverse 說法不同，**未證實**）、活動里程碑。
 - **Judgment Necklace / Moonscar Bracer** 屬後期裝，建議基礎暴擊率約 71–100% 再換上。
-- **Ender's Echo 機制**：開局故意死一次，拿 Eternal Chest 的永久增益（Eternal Suit 復活）——這是 2024 年的玩法，目前仍被提及。
+- **Ender's Echo 機制**：開局故意死一次，拿 Eternal Chest 的永久增益（Eternal Suit 復活）——這是 2024 年的玩法，目前仍被提及。**（2026-12-18：未證實；mTurboGamer「開局死兩次」版本驗證 0-3 沒通過。要穿永恆戰衣才有，使用者穿天啟戰衣，不適用）**
 - **角色**：
   - 通用排名（allclash 2026-01）：Venato S+、Taloxa S、Metallia/Master Yang A+、King/Joey A、Worm B+。
   - Worm 被稱為 Ender's Echo 專用角色，但佔一個被動欄。
   - Venato 指南（2026-08）：Taloxa 在 EE 前中期通常較強；Venato 要 A5（理想 A7）才明顯超越；Taloxa A4 可放支援位提供 Laceration。
-  - Synergy 指南（2026-08）：Taloxa 主位，左支援 Metallia，右支援 King 或 Master Yang；技能用 TB Drone、TB Soccer、TB Laser（TB Laser 加暴擊，可在 EE 取代 Drone）。
-- **局內技能**：Energy Cube（最重要）、HE Fuel、Hi-Power Bullet、Survivor Instinct（Boss 模式）。
+  - Synergy 指南（2026-08）：Taloxa 主位，左支援 Metallia，右支援 King 或 Master Yang；技能用 TB Drone、TB Soccer、TB Laser（TB Laser 加暴擊，可在 EE 取代 Drone）。**（2026-12-18：「TB Drone／Soccer／Laser」1-2、「TB Laser 取代 Drone」0-3，都沒通過驗證，不採用）**
+- **局內技能**：Energy Cube（最重要）、HE Fuel、Hi-Power Bullet、Survivor Instinct（Boss 模式）。**（2026-12-18：只有能量塊通過驗證；高爆燃料、強力彈頭、生存本能都是「找不到足夠支持」，不是被證明錯，詳見下一節）**
+
+## 局內技能（2026-12-18 深度研究）
+找了 17 個來源（英、日、中），驗證 25 條說法，12 條通過、13 條沒通過。「沒通過」代表找不到足夠支持，不一定是錯的；部分驗證者的搜尋額度用完了。
+
+通過驗證的：
+- **雙絕槍兩個技能＋A／B 無人機最優先**。兩台無人機都到 5 星合成毀滅者；裝了能量制導系統就變雙生毀滅者（遊戲內說明：技能傷害 +75%、附帶毀滅力場）。mTurboGamer〈Twin Lance Guide〉說無人機是雙絕槍最好的第二主力；Game8 也把破壞者列為末世迴響三大技能之一。注意排行榜上的占比歸屬待確認（見上面「名稱待確認」）。
+- **雙絕槍永恆 1 星（E1）後，兩個技能開局就是 Lv3**，進化成最終形態只要選 5 次（原本 9 次）。使用者已經過 E1，已生效，省下的選擇次數拿去升無人機。來源：mTurboGamer 三篇（2026-07～09）、TapTap（2026-02）。
+- **被動首選是能量塊**：減少雙絕槍所有技能的冷卻，也是雷射 → 湮滅射線（Death Ray）的進化被動。「最重要」是 mTurboGamer 自己的排名，沒有實測數字。
+- **足球雙生（量子機器人）只有 B 級**：原文說傷害「relatively low compared to the S-tier options」。2026-11-27 排行榜抽到的 8 人都沒帶足球。
+- **Game8 的局內建議**（2026-12-14 更新）：先升武器技能和 A／B 無人機；核心技能成形後，寧可少撿經驗也要站在打得到 Boss 的距離。三大技能是雙絕槍最終進化技、破壞者、烈陽掌。**烈陽掌要楊大師當主角，使用者用塔洛西婭主角，不適用。**
+- **Game8 的末世迴響規則**：不能看廣告或用復活幣復活，裝備附帶的復活可以用；每天取最好的 2 場計分；段位越高戰鬥屬性 buff 越多。這段是 2024-09-26 寫的，v5.x 是否還一樣沒有其他來源確認。
+
+沒通過驗證的（保留在這裡備查，不要當成建議）：
+- 強力彈頭＋生存本能是 Boss 模式最佳被動（0-3）、強力彈頭永遠第一（0-3）、高爆燃料大幅增加雙絕槍範圍（1-2）、Game8 的「忍法書、強力彈頭、球鞋、磁鐵、能量塊」清單（0-3）。
+- mTurboGamer〈Ender's Echo〉的技能順序（無人機 → 烈陽掌 → 哨箭 → 超級雷暴，可能是雙生之前的舊順序）（0-3）、「開局死兩次」（0-3）。
+- 鑽頭雙生在末世迴響是 S 級（0-3）、燃燒瓶雙生 C 級不適合打 Boss（0-3）、特工同調高等級對 Boss +20%（0-3）、Spirit Shuriken 是末世迴響最佳進化（0-3）。
+
+待查：
+- 「破滅新生」是哪個技能（見上）。
+- 能量塊以外的被動，實際傷害差距多少。
+- 5.4.0 之後技能或雙生配件有沒有調整數值。
+- 無人機合成後空出的格子，補湮滅射線、噴油器還是冰火哨箭最划算。
+
+來源（日期是發布／最後更新）：
+- [mTurboGamer – Twin Lance Guide](https://mturbogamer.com/2026/07/survivor-io-twin-lance-guide/)（2026-07-23／09-06，超過 3 個月）
+- [mTurboGamer – Twinborn Guide](https://mturbogamer.com/2026/08/survivor-io-twinborn-guide/)（2026-08-06／09-07，超過 3 個月）
+- [mTurboGamer – How to Evolve](https://mturbogamer.com/2026/08/survivor-io-how-to-evolve/)（2026-08-02／09-06，超過 3 個月）
+- [mTurboGamer – Starforged Havoc](https://mturbogamer.com/2026/08/survivor-io-starforged-havoc/)（2026-08-04／09-07，超過 3 個月）
+- [mTurboGamer – Weapon Evolutions](https://mturbogamer.com/2022/10/survivor-io-what-is-evo-weapon-evolutions/)（2022-10-08／2026-09-01，基本配方）
+- [Game8 – 末世反響の攻略](https://game8.jp/dadasurvivor/554894)（2023-09-25／2026-12-14，技能段落改動日期不明）
+- [TapTap – 雙絕技能初始 3 級](https://www.taptap.cn/moment/769366490926285009)（約 2026-02-07，超過 3 個月）
 
 ## 科技配件／雙生配件（2026-11-27 補查）
 - [mTurboGamer – Twinborn Guide](https://mturbogamer.com/2026/08/survivor-io-twinborn-guide/)（2026-08-06，2026-09-07 更新）：

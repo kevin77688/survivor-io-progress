@@ -126,6 +126,7 @@
 | 高能量重力擴散器（燃燒瓶態） | Twinborn Molotov | ✅（中文） |
 | 機械骨骼系統 / 能量收集器 / 量子偏振器 / 精確制導系統 / 重力控制器 / 納米機器人 / 傳導輔助器 / 相位轉換器 / 高效維持裝置 | Exoskeleton / Energy Collector / Quantum Transmitter(Polarizer) / Precision Device / … | ✅（中文） |
 | 雙生無人機 → 雙生毀滅者 | Twinborn Drone → Twinborn Destroyer | ✅ |
+| 破滅新生 | 推定 Havoc Nova（雙絕槍最終進化技；Game8 日文「破滅新星」） | ❓（推定，不是無人機；待戰鬥記錄確認） |
 | 反物質生成器 | （鑽頭配件，英文名待補） | ✅ |
 | 鑽頭彈 | Drill Shot | ✅ |
 | 雷射、足球、閃電、燃燒瓶的雙生配件 | Twinborn Laser / Soccer / Lightning / Molotov | ❓ |
