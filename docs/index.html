@@ -211,12 +211,16 @@ main{flex:1;min-height:0;order:2;overflow-y:auto;-webkit-overflow-scrolling:touc
 .gr-h{display:flex;align-items:center;gap:10px;margin-bottom:8px}
 .gr-h .tile{width:40px;height:40px;font-size:23px;border-radius:9px}
 .gr-h h3{font:700 16px var(--f-body)}
-.opt{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
-.opt>span{font-size:11.500px;font-weight:700;text-align:center;border-radius:6px;padding:2px 0;align-self:start;margin-top:2px}
-.o1>span{background:var(--accent);color:#231a00}
-.o2>span{background:var(--panel-2);color:var(--ink)}
-.o3>span{border:1px solid var(--line);color:var(--ink-2)}
-.ox>span{background:var(--red);color:#fff}
+.opt{display:grid;grid-template-columns:52px 36px minmax(0,1fr);gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
+.opt>span:first-child{font-size:11.500px;font-weight:700;text-align:center;border-radius:6px;padding:2px 0;align-self:start;margin-top:2px}
+.o1>span:first-child{background:var(--accent);color:#231a00}
+.o2>span:first-child{background:var(--panel-2);color:var(--ink)}
+.o3>span:first-child{border:1px solid var(--line);color:var(--ink-2)}
+.ox>span:first-child{background:var(--red);color:#fff}
+.opt-ic{width:36px;height:36px;border-radius:8px;overflow:hidden;align-self:start;margin-top:1px;flex:none}
+.opt-ics{display:flex;flex-direction:column;gap:3px;align-self:start;margin-top:1px}
+.opt-ics .opt-ic{width:30px;height:30px;border-radius:6px}
+.opt-no-ic{grid-column:2/4}
 .opt b{font-weight:500}
 .opt em{display:block;font-style:normal;font-size:12.500px;color:var(--ink-2)}
 </style>
@@ -226,48 +230,48 @@ main{flex:1;min-height:0;order:2;overflow-y:auto;-webkit-overflow-scrolling:touc
   <div class="gear">
     <div class="gr">
       <div class="gr-h"><div class="tile t-r"><img class="game-icon" src="img/kunai.webp" alt="苦無"></div><h3>武器</h3></div>
-      <div class="opt o1"><span>首選</span><div><b>苦無</b> <small>Kunai</small><em>自動索敵，走位不影響輸出</em></div></div>
-      <div class="opt o2"><span>替代</span><div><b>蛇劍</b>（混沌系的劍）<em>攻略說要紅色品質才好用，前期沒有也沒關係</em></div></div>
-      <div class="opt o3"><span>下位</span><div><b>低品質苦無</b><em>綠色、紫色苦無就能一路推到史詩，邊推邊換</em></div></div>
+      <div class="opt o1"><span>首選</span><div class="opt-ic"><img class="game-icon" src="img/kunai.webp" alt="苦無"></div><div><b>苦無</b> <small>Kunai</small><em>自動索敵，走位不影響輸出</em></div></div>
+      <div class="opt o2"><span>替代</span><div class="opt-ic"><img class="game-icon" src="img/sword-of-disorder.webp" alt="蛇劍"></div><div><b>蛇劍</b>（混沌系的劍）<em>攻略說要紅色品質才好用，前期沒有也沒關係</em></div></div>
+      <div class="opt o3"><span>下位</span><div class="opt-ic"><img class="game-icon" src="img/kunai.webp" alt="苦無"></div><div><b>低品質苦無</b><em>綠色、紫色苦無就能一路推到史詩，邊推邊換</em></div></div>
     </div>
     <div class="gr">
       <div class="gr-h"><div class="tile t-b"><img class="game-icon" src="img/eternal-necklace.webp" alt="項鍊"></div><h3>項鍊</h3></div>
-      <div class="opt o1"><span>首選</span><div><b>永恆項鍊</b> <small>Eternal Necklace</small><em>官方攻略的滿盾配置</em></div></div>
-      <div class="opt o2"><span>替代</span><div><b>分裂之石</b>（混沌項鍊）、<b>破壞項鍊</b> <small>Voidwaker Emblem</small></div></div>
-      <div class="opt o3"><span>下位</span><div><b>軍用項鍊</b> <small>Army Necklace</small><em>或先戴撿到的普通紫色項鍊</em></div></div>
+      <div class="opt o1"><span>首選</span><div class="opt-ic"><img class="game-icon" src="img/eternal-necklace.webp" alt="永恆項鍊"></div><div><b>永恆項鍊</b> <small>Eternal Necklace</small><em>官方攻略的滿盾配置</em></div></div>
+      <div class="opt o2"><span>替代</span><div class="opt-ics"><div class="opt-ic"><img class="game-icon" src="img/stone-of-cleaving.webp" alt="分裂之石"></div><div class="opt-ic"><img class="game-icon" src="img/voidwaker-emblem.webp" alt="破壞項鍊"></div></div><div><b>分裂之石</b>（混沌項鍊）、<b>破壞項鍊</b> <small>Voidwaker Emblem</small></div></div>
+      <div class="opt o3"><span>下位</span><div class="opt-ic"><img class="game-icon" src="img/army-necklace.webp" alt="軍用項鍊"></div><div><b>軍用項鍊</b> <small>Army Necklace</small><em>或先戴撿到的普通紫色項鍊</em></div></div>
     </div>
     <div class="gr">
       <div class="gr-h"><div class="tile t-r"><img class="game-icon" src="img/chaos-gauntlet.webp" alt="手套"></div><h3>手套</h3></div>
-      <div class="opt o1"><span>首選</span><div><b>混沌手套</b><em>官方和玩家攻略都選它</em></div></div>
-      <div class="opt o2"><span>替代</span><div><b>破壞手套</b> <small>Voidwaker Handguards</small></div></div>
-      <div class="opt o3"><span>下位</span><div><b>軍用手套</b> <small>Army Gloves</small></div></div>
-      <div class="opt ox"><span>避免</span><div><b>永恆手套</b><em>滿盾流的攻略作者特別提醒別用</em></div></div>
+      <div class="opt o1"><span>首選</span><div class="opt-ic"><img class="game-icon" src="img/chaos-gauntlet.webp" alt="混沌手套"></div><div><b>混沌手套</b><em>官方和玩家攻略都選它</em></div></div>
+      <div class="opt o2"><span>替代</span><div class="opt-ic"><img class="game-icon" src="img/voidwaker-handguards.webp" alt="破壞手套"></div><div><b>破壞手套</b> <small>Voidwaker Handguards</small></div></div>
+      <div class="opt o3"><span>下位</span><div class="opt-ic"><img class="game-icon" src="img/army-gloves.webp" alt="軍用手套"></div><div><b>軍用手套</b> <small>Army Gloves</small></div></div>
+      <div class="opt ox"><span>避免</span><div class="opt-ic"><img class="game-icon" src="img/eternal-gloves.webp" alt="永恆手套"></div><div><b>永恆手套</b><em>滿盾流的攻略作者特別提醒別用</em></div></div>
     </div>
     <div class="gr">
       <div class="gr-h"><div class="tile t-g"><img class="game-icon" src="img/armor-of-quietus.webp" alt="衣服"></div><h3>衣服</h3></div>
-      <div class="opt o1"><span>首選</span><div><b>亡者之甲</b> <small>Armor of Quietus</small><em>每一篇攻略都把它排第一</em></div></div>
-      <div class="opt o2"><span>替代</span><div><b>永恆戰衣</b> <small>Eternal Suit</small><em>護盾回復流的作者用它；之後想點事不過三也建議穿</em></div></div>
-      <div class="opt o3"><span>下位</span><div>攻略沒有列<em>先穿撿到品質最高的那件</em></div></div>
+      <div class="opt o1"><span>首選</span><div class="opt-ic"><img class="game-icon" src="img/armor-of-quietus.webp" alt="亡者之甲"></div><div><b>亡者之甲</b> <small>Armor of Quietus</small><em>每一篇攻略都把它排第一</em></div></div>
+      <div class="opt o2"><span>替代</span><div class="opt-ic"><img class="game-icon" src="img/eternal-suit.webp" alt="永恆戰衣"></div><div><b>永恆戰衣</b> <small>Eternal Suit</small><em>護盾回復流的作者用它；之後想點事不過三也建議穿</em></div></div>
+      <div class="opt o3"><span>下位</span><div class="opt-no-ic">攻略沒有列<em>先穿撿到品質最高的那件</em></div></div>
     </div>
     <div class="gr">
       <div class="gr-h"><div class="tile t-g"><img class="game-icon" src="img/eternal-belt.webp" alt="腰帶"></div><h3>腰帶</h3></div>
-      <div class="opt o1"><span>首選</span><div><b>永恆腰帶</b> <small>Eternal Belt</small></div></div>
-      <div class="opt o2"><span>替代</span><div><b>扭曲腰帶</b> <small>Twisting Belt</small><em>混沌系；官方配置裡和永恆腰帶並列</em></div></div>
-      <div class="opt o3"><span>下位</span><div>攻略沒有列<em>先穿撿到品質最高的那件</em></div></div>
+      <div class="opt o1"><span>首選</span><div class="opt-ic"><img class="game-icon" src="img/eternal-belt.webp" alt="永恆腰帶"></div><div><b>永恆腰帶</b> <small>Eternal Belt</small></div></div>
+      <div class="opt o2"><span>替代</span><div class="opt-ic"><img class="game-icon" src="img/twisting-belt.webp" alt="扭曲腰帶"></div><div><b>扭曲腰帶</b> <small>Twisting Belt</small><em>混沌系；官方配置裡和永恆腰帶並列</em></div></div>
+      <div class="opt o3"><span>下位</span><div class="opt-no-ic">攻略沒有列<em>先穿撿到品質最高的那件</em></div></div>
     </div>
     <div class="gr">
       <div class="gr-h"><div class="tile t-b"><img class="game-icon" src="img/eternal-boots.webp" alt="鞋子"></div><h3>鞋子</h3></div>
-      <div class="opt o1"><span>首選</span><div><b>永恆戰靴</b> <small>Eternal Boots</small></div></div>
-      <div class="opt o2"><span>替代</span><div><b>破壞鞋</b> <small>Voidwaker Treads</small></div></div>
-      <div class="opt o3"><span>下位</span><div><b>能量鞋</b><em>普通裝。攻略作者前期穿的就是紫色能量鞋</em></div></div>
-      <div class="opt ox"><span>小心</span><div><b>迷惘之鞋</b>（混沌鞋）<small>Shoes of Confusion</small><em>會反向走位，打 Boss 容易暴斃。攻略建議紅色品質、而且習慣了才穿</em></div></div>
+      <div class="opt o1"><span>首選</span><div class="opt-ic"><img class="game-icon" src="img/eternal-boots.webp" alt="永恆戰靴"></div><div><b>永恆戰靴</b> <small>Eternal Boots</small></div></div>
+      <div class="opt o2"><span>替代</span><div class="opt-ic"><img class="game-icon" src="img/voidwaker-treads.webp" alt="破壞鞋"></div><div><b>破壞鞋</b> <small>Voidwaker Treads</small></div></div>
+      <div class="opt o3"><span>下位</span><div class="opt-no-ic"><b>能量鞋</b><em>普通裝。攻略作者前期穿的就是紫色能量鞋</em></div></div>
+      <div class="opt ox"><span>小心</span><div class="opt-ic"><img class="game-icon" src="img/shoes-of-confusion.webp" alt="迷惘之鞋"></div><div><b>迷惘之鞋</b>（混沌鞋）<small>Shoes of Confusion</small><em>會反向走位，打 Boss 容易暴斃。攻略建議紅色品質、而且習慣了才穿</em></div></div>
     </div>
     <div class="gr">
       <div class="gr-h"><div class="tile t-n"><svg class="ic" style="font-size:24px"><use href="#i-paw"/></svg></div><h3>寵物</h3></div>
-      <div class="opt o1"><span>首選</span><div><b>老鷹</b><em>攻擊會疊冷卻縮減和傷害；橙色可以多帶一件戰利品</em></div></div>
-      <div class="opt o2"><span>替代</span><div><b>DD-6（機甲）</b><em>橙色有一次免死，求穩的時候用</em></div></div>
-      <div class="opt o2"><span>送死流</span><div><b>狗子</b><em>橙、紅品質死亡時有機率保留高品質裝備，配保險箱天賦最多保 3 件</em></div></div>
-      <div class="opt o3"><span>刷裝</span><div><b>青蛙</b><em>橙、紅品質開塔有機率多掉戰利品</em></div></div>
+      <div class="opt o1"><span>首選</span><div class="opt-no-ic"><b>老鷹</b><em>攻擊會疊冷卻縮減和傷害；橙色可以多帶一件戰利品</em></div></div>
+      <div class="opt o2"><span>替代</span><div class="opt-no-ic"><b>DD-6（機甲）</b><em>橙色有一次免死，求穩的時候用</em></div></div>
+      <div class="opt o2"><span>送死流</span><div class="opt-no-ic"><b>狗子</b><em>橙、紅品質死亡時有機率保留高品質裝備，配保險箱天賦最多保 3 件</em></div></div>
+      <div class="opt o3"><span>刷裝</span><div class="opt-no-ic"><b>青蛙</b><em>橙、紅品質開塔有機率多掉戰利品</em></div></div>
     </div>
   </div>
   <p class="fine">英文名只標我有把握的；沒標的請用中文名對照。攻略來自簡中服，繁中服的譯名可能不同。</p>
