@@ -237,8 +237,9 @@ main{flex:1;min-height:0;order:2;overflow-y:auto;-webkit-overflow-scrolling:touc
 .chg-box{margin-top:10px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
 .chg-box summary{cursor:pointer;padding:9px 12px;font-weight:700;font-size:14px}
 .chg-list{list-style:none;margin:0;padding:0 6px 6px}
-.chg-list button{width:100%;display:grid;grid-template-columns:10px minmax(0,1fr) auto auto;gap:9px;align-items:center;padding:7px 6px;border:0;border-top:1px solid var(--line);background:none;cursor:pointer;text-align:left;font-size:14px}
+.chg-list button{width:100%;display:grid;grid-template-columns:10px 20px minmax(0,1fr) auto auto;gap:6px;align-items:center;padding:7px 6px;border:0;border-top:1px solid var(--line);background:none;cursor:pointer;text-align:left;font-size:14px}
 .chg-list .sw{width:10px;height:10px;border-radius:3px}
+.chg-list .chg-ic{width:20px;height:20px;border-radius:4px}
 .chg-list .lv{font:500 13px var(--f-num);color:var(--ink-2);font-variant-numeric:tabular-nums}
 .chg-list .pl{font:600 13px var(--f-num);color:#231a00;background:var(--accent);border-radius:6px;padding:0 6px;font-variant-numeric:tabular-nums}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--ink-2);margin:0 0 10px}
@@ -247,6 +248,8 @@ main{flex:1;min-height:0;order:2;overflow-y:auto;-webkit-overflow-scrolling:touc
 .tree{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 12px;max-width:520px;margin:0 auto}
 .nd{position:relative;min-height:54px;padding:6px 6px 7px 9px;border-radius:9px;border:1px dashed var(--line);border-left:4px solid var(--c);background:transparent;cursor:pointer;text-align:left;display:flex;flex-direction:column;justify-content:center;gap:5px;color:var(--ink-3)}
 .nd.c-r{--c:var(--red)}.nd.c-g{--c:var(--green)}.nd.c-b{--c:var(--blue)}
+.nd-row{display:flex;align-items:center;gap:4px}
+.nd-ic{width:22px;height:22px;border-radius:5px;flex:none}
 .nd .nm{font:500 13px/1.25 var(--f-body);overflow-wrap:anywhere}
 .nd.tr .nm{text-decoration:underline dotted var(--ink-3);text-underline-offset:3px}
 .nd.on{border-style:solid;border-color:color-mix(in srgb,var(--c) 55%,var(--line));border-left-color:var(--c);background:color-mix(in srgb,var(--c) 20%,var(--panel));color:var(--ink)}
@@ -338,6 +341,7 @@ var ZH=["核心力量","相對速度","三級包","腎上腺素","生而赴死",
 var EN=["Core Strength","Relative Speed","Lv.3 Bag","Adrenal Surge","Born to Die","Charge Shield","Clarity Boost","Core Strength","Meat Mountain","Core Strength","High Overload","One More Time","Blood Giant","Intensity","Ninja","Warding Talisman","Risks and Reward","Shield Frenzy","Bloodletting","Energized","Finance Advisor","Dauntless","Unwavering Will","Core Strength","Bounty Contract","Skill Collector","All-in","Witch's Brew","Gunmeister","Safe Box","Core Strength","Core Strength","Born Again","Double Blessing","Weak Prey","Reverse Guard","Delayed Pain","Three Strikes","Family Empire","Double-Edged Sword","Damage Conversion","Breath of Life","First Strike","Blood Frenzy","Core Strength","Shield Bash","Titan Shield","Gas Mask","Core Strength","Martyr","Sacred Sword","Woundless","Corrupted","Shield Conversion","Conversion","Core Strength","Death Immunity","Altar Envoy","Shield Cycle","Core Strength","Eternally Clad","Hot-Blooded","Golden Touch","Core Strength","Elite Player","Flesh Bargain","Neck and Neck"];
 var CAT="rgbgrrrrgr"+"rbrgrgrrrr"+"bggrrgrgrb"+"rrggbggrbr"+"ggrrrrggrr"+"rrrrrrgrgr"+"grbrrrr";
 var MYTR=[1,2,3,4,11,13,14,15,20,21,22,28,33,38,41,42,45,47,56,60];
+var TIMG=["core-strength","relative-speed","lv3-bag","adrenal-surge","born-to-die","charge-shield","clarity-boost","core-strength","meat-mountain","core-strength","high-overload","one-more-time","blood-giant","intensity","ninja","warding-talisman","risk-and-reward","shield-frenzy","bloodletting","energized","finance-advisor","dauntless","unwavering-will","core-strength","bounty-contract","skill-collector","all-in","witchs-brew","gunmeister","safe-box","core-strength","core-strength","born-again","double-blessing","weak-prey","reverse-guard","delayed-pain","three-strikes","family-empire","double-edged-sword","damage-conversion","breath-of-life","first-strike","blood-frenzy","core-strength","shield-bash","titan-shield","gas-mask","core-strength","matyr","sacred-sword","woundless","corrupted","shield-conversion","conversion","core-strength","death-immunity","altar-envoy","shield-cycle","core-strength","eternally-clad","hot-blooded","golden-touch","core-strength","elite-player","flesh-bargain","neck-and-neck"];
 var CORE=[5,19,25,27,40,46,51,58,64], SIDE=[8,12], OFFI=[17,53,61,66];
 var CS="每顆星可以選攻擊或生命。攻略建議優先選攻擊 +40，生命 +160 排後面。";
 var NOTE={0:CS,7:CS,9:CS,23:CS,30:CS,31:CS,44:CS,48:CS,55:CS,59:CS,63:CS,
@@ -394,10 +398,13 @@ function levelsAt(i,v){var L=[];for(var k=0;k<67;k++)L[k]=0;for(var s=0;s<=i;s++
     var b=document.createElement("button");b.type="button";
     b.className="nd c-"+CAT[id]+(MYTR.indexOf(id)>=0?" tr":"")+(id>0&&c<2?" hr":"")+((r>0||id===2)?" vd":"");
     b.dataset.id=id;
+    var row=document.createElement("div");row.className="nd-row";
+    var ic=document.createElement("img");ic.className="nd-ic";ic.src="img/talents/"+TIMG[id]+".webp";ic.alt="";ic.loading="lazy";
     var nm=document.createElement("span");nm.className="nm";nm.textContent=ZH[id];
+    row.appendChild(ic);row.appendChild(nm);
     var pp=document.createElement("span");pp.className="pips";for(var i=0;i<5;i++)pp.appendChild(document.createElement("i"));
     var pl=document.createElement("span");pl.className="pl";
-    b.appendChild(nm);b.appendChild(pp);b.appendChild(pl);
+    b.appendChild(row);b.appendChild(pp);b.appendChild(pl);
     b.addEventListener("click",function(){openSheet(id)});
     nodes[id]=b;return b;
   }
@@ -431,10 +438,11 @@ function levelsAt(i,v){var L=[];for(var k=0;k<67;k++)L[k]=0;for(var s=0;s<=i;s++
     d.forEach(function(p){
       var id=p[0],li=document.createElement("li"),b=document.createElement("button");b.type="button";
       var sw=document.createElement("i");sw.className="sw";sw.style.background=CATCOL[CAT[id]];
+      var cic=document.createElement("img");cic.className="chg-ic";cic.src="img/talents/"+TIMG[id]+".webp";cic.alt="";cic.loading="lazy";
       var nm=document.createElement("span");nm.textContent=ZH[id]+"　";var e=document.createElement("small");e.textContent=EN[id];nm.appendChild(e);
       var lv=document.createElement("span");lv.className="lv";lv.textContent=prev[id]?prev[id]+" → "+p[1]+" 星":p[1]+" 星";
       var pl=document.createElement("span");pl.className="pl";pl.textContent="+"+(p[1]-prev[id]);
-      b.appendChild(sw);b.appendChild(nm);b.appendChild(lv);b.appendChild(pl);
+      b.appendChild(sw);b.appendChild(cic);b.appendChild(nm);b.appendChild(lv);b.appendChild(pl);
       b.addEventListener("click",function(){nodes[id].scrollIntoView({block:"center",behavior:"smooth"});openSheet(id)});
       li.appendChild(b);ul.appendChild(li);
     });
