@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>逃離行動滿盾流攻略</title>
-<meta name="description" content="彈殼特攻隊（Survivor.io）逃離行動的滿血護盾流攻略，分成技能、裝備、天賦配點三個分頁。">
+<meta name="description" content="彈殼特攻隊（Survivor.io）逃離行動滿血護盾流＋末世迴響技能攻略。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
@@ -52,6 +52,7 @@ button{font:inherit;color:inherit}
   <symbol id="i-belt" viewBox="0 0 48 48"><rect x="4" y="18" width="40" height="12" rx="3"/><rect x="18" y="14" width="12" height="20" rx="3"/></symbol>
   <symbol id="i-boot" viewBox="0 0 48 48"><path d="M15 5h13v21l14 6v9H15zM15 35h27"/></symbol>
   <symbol id="i-paw" viewBox="0 0 48 48"><circle cx="13" cy="19" r="4"/><circle cx="24" cy="12" r="4"/><circle cx="35" cy="19" r="4"/><path d="M24 23c-7 0-12 7-10 13 2 5 8 3 10 3s8 2 10-3c2-6-3-13-10-13z"/></symbol>
+  <symbol id="i-echo" viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="7"/><path d="M24 4v8M24 36v8M4 24h8M36 24h8"/></symbol>
 </svg>
 
 <style>
@@ -60,7 +61,7 @@ button{font:inherit;color:inherit}
 .top h1{font:700 19px/1.3 var(--f-body)}
 .top h1 b{color:var(--accent);font-weight:700}
 .top p{font-size:12.500px;color:var(--ink-2)}
-.tabs{flex:none;order:3;display:grid;grid-template-columns:repeat(3,1fr);background:var(--panel);border-top:1px solid var(--line)}
+.tabs{flex:none;order:3;display:grid;grid-template-columns:repeat(4,1fr);background:var(--panel);border-top:1px solid var(--line)}
 .tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 4px 10px;color:var(--ink-3);text-decoration:none;font:500 12.500px var(--f-body);border-top:3px solid transparent;margin-top:-1px}
 .tabs a .ic{font-size:22px}
 .tabs a[aria-current="page"]{color:var(--accent);border-top-color:var(--accent)}
@@ -72,7 +73,7 @@ main{flex:1;min-height:0;order:2;overflow-y:auto;-webkit-overflow-scrolling:touc
 .sub{font:700 15px var(--f-body);margin:22px 0 10px;display:flex;align-items:center;gap:8px}
 .sub::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--accent)}
 @media (min-width:760px){
-  .tabs{order:1;border-top:0;border-bottom:1px solid var(--line);justify-content:center;grid-template-columns:repeat(3,minmax(0,220px))}
+  .tabs{order:1;border-top:0;border-bottom:1px solid var(--line);justify-content:center;grid-template-columns:repeat(4,minmax(0,180px))}
   .tabs a{flex-direction:row;justify-content:center;gap:8px;font-size:15px;padding:11px 8px;border-top:0;border-bottom:3px solid transparent;margin:0 0 -1px}
   .tabs a[aria-current="page"]{border-bottom-color:var(--accent)}
   .top h1{font-size:22px}
@@ -86,6 +87,7 @@ main{flex:1;min-height:0;order:2;overflow-y:auto;-webkit-overflow-scrolling:touc
   <a href="#skills" data-tab="skills"><svg class="ic"><use href="#i-bolt"/></svg>技能</a>
   <a href="#gear" data-tab="gear"><svg class="ic"><use href="#i-armor"/></svg>裝備</a>
   <a href="#talents" data-tab="talents"><svg class="ic"><use href="#i-cube"/></svg>配點</a>
+  <a href="#echo" data-tab="echo"><svg class="ic"><use href="#i-echo"/></svg>末世迴響</a>
 </nav>
 
 <main id="scroller"><div class="wrap">
@@ -308,6 +310,46 @@ main{flex:1;min-height:0;order:2;overflow-y:auto;-webkit-overflow-scrolling:touc
   <p class="fine">格子顏色和遊戲裡那一格的底色相同，方便對位置。每顆星 1 點、每格最多 5 星，這兩點已經用計算器網站的預設配點驗算過。核心力量每顆星可以選攻擊或生命，攻略建議優先選攻擊 +40。</p>
 </section>
 
+<section class="view" id="echo" data-view="echo">
+  <h2>末世迴響 技能選擇</h2>
+  <p class="lead">雙絕槍（創星破滅）佔 2 格武器欄，剩 4 格選技能。月殤護手被動觸發不佔欄位，但貢獻全隊 27–40% 傷害。下面是排行榜歸納的技能優先度，能選越前面的越好。</p>
+
+  <h3 class="sub">主動技能（從高到低）</h3>
+  <div class="recs">
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/drone.webp" alt="無人機"></div><div><h3><span class="rank">1</span> A + B 無人機</h3><div class="rec-p">兩台互合 → 破滅新生，佔 11–17% 傷害</div></div><span class="tag">必選</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/laser-launcher.webp" alt="雷射"></div><div><h3><span class="rank">2</span> 雷射控制器</h3><div class="rec-p"><img class="game-icon" src="img/energy-cube.webp" alt="">能量塊 → 湮滅射線</div></div><span class="tag">核心</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/molotov.webp" alt="燃燒瓶"></div><div><h3><span class="rank">3</span> 燃燒瓶</h3><div class="rec-p"><img class="game-icon" src="img/oil-bond.webp" alt="">油桶 → 噴油器（觸發重傷＋易傷）</div></div><span class="tag">核心</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/drill-shot.webp" alt="鑽頭彈"></div><div><h3><span class="rank">4</span> 鑽頭彈</h3><div class="rec-p"><img class="game-icon" src="img/ammo-thruster.webp" alt="">推進器 → 冰火哨箭（諧振 1080）</div></div><span class="tag">替補</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/lightning-emitter.webp" alt="雷電"></div><div><h3><span class="rank">5</span> 雷電發射器</h3><div class="rec-p"><img class="game-icon" src="img/energy-cube.webp" alt="">能量塊 → 渦旋狂雷（諧振 900）</div></div><span class="tag">替補</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/soccer-ball.webp" alt="足球"></div><div><h3><span class="rank">6</span> 足球</h3><div class="rec-p"><img class="game-icon" src="img/sports-shoes.webp" alt="">球鞋 → 量子球（諧振 900）</div></div><span class="tag">替補</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/rpg.webp" alt="RPG"></div><div><h3><span class="rank">7</span> RPG</h3><div class="rec-p"><img class="game-icon" src="img/he-fuel.webp" alt="">高爆燃料 → 追蹤飛彈</div></div><span class="tag">下位</span></div>
+    <div class="rec"><div class="rec-ic" style="background:var(--panel-2);display:grid;place-items:center;border-radius:11px"><svg class="ic" style="font-size:28px;color:var(--ink-2)"><use href="#i-thrust"/></svg></div><div><h3><span class="rank">8</span> 躍遷浮游砲</h3><div class="rec-p">不需被動，晉級線附近有人帶</div></div><span class="tag">下位</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/modular-mine.webp" alt="地雷"></div><div><h3><span class="rank">9</span> 地雷</h3><div class="rec-p">和燃燒瓶或雷電合成組合雷</div></div><span class="tag">下位</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/guardian.webp" alt="守衛者"></div><div><h3><span class="rank">10</span> 守衛者</h3><div class="rec-p"><img class="game-icon" src="img/exo-bracer.webp" alt="">外骨骼臂甲 → 不死護衛</div></div><span class="tag">不建議</span></div>
+  </div>
+
+  <h3 class="sub">被動技能（從高到低）</h3>
+  <div class="recs">
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/energy-cube.webp" alt="能量塊"></div><div><h3><span class="rank">1</span> 能量塊</h3><div class="rec-p">進化雷射＋雷電，一個被動帶兩把超武</div></div><span class="tag">最優先</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/oil-bond.webp" alt="油桶"></div><div><h3><span class="rank">2</span> 油桶</h3><div class="rec-p">進化燃燒瓶 → 噴油器</div></div><span class="tag">核心</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/ammo-thruster.webp" alt="推進器"></div><div><h3><span class="rank">3</span> 推進器</h3><div class="rec-p">進化鑽頭彈 → 冰火哨箭</div></div><span class="tag">替補</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/sports-shoes.webp" alt="球鞋"></div><div><h3><span class="rank">4</span> 球鞋</h3><div class="rec-p">進化足球 → 量子球</div></div><span class="tag">替補</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/he-fuel.webp" alt="高爆燃料"></div><div><h3><span class="rank">5</span> 高爆燃料</h3><div class="rec-p">進化 RPG → 追蹤飛彈</div></div><span class="tag">下位</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/exo-bracer.webp" alt="外骨骼臂甲"></div><div><h3><span class="rank">6</span> 外骨骼臂甲</h3><div class="rec-p">進化守衛者 → 不死護衛</div></div><span class="tag">不建議</span></div>
+  </div>
+
+  <h3 class="sub">你的裝備自帶的增傷</h3>
+  <p style="font-size:14px;color:var(--ink-2);max-width:62ch;margin-bottom:8px">這些效果不需要選技能，由你目前的裝備和角色自動觸發：</p>
+  <div class="recs" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">
+    <div class="rec"><div class="rec-ic" style="background:var(--blue);display:grid;place-items:center;border-radius:11px"><span style="font-size:16px;font-weight:700;color:#fff">冰</span></div><div><h3>冰緩</h3><div class="rec-p">來自冰霜戰靴</div></div></div>
+    <div class="rec"><div class="rec-ic" style="background:var(--red);display:grid;place-items:center;border-radius:11px"><span style="font-size:16px;font-weight:700;color:#fff">裂</span></div><div><h3>裂傷</h3><div class="rec-p">來自塔洛西婭火力武裝</div></div></div>
+    <div class="rec"><div class="rec-ic" style="background:#8b5cf6;display:grid;place-items:center;border-radius:11px"><span style="font-size:16px;font-weight:700;color:#fff">重</span></div><div><h3>重傷</h3><div class="rec-p">來自雙生燃燒瓶配件</div></div></div>
+    <div class="rec"><div class="rec-ic" style="background:var(--accent);display:grid;place-items:center;border-radius:11px"><span style="font-size:16px;font-weight:700;color:#231a00">易</span></div><div><h3>易傷</h3><div class="rec-p">來自金色特工同調 Lv.3</div></div></div>
+  </div>
+
+  <p class="fine">排序依據：2026-11-27 Ender's Echo Elite III 排行榜（前三名＋晉級線附近第 19–23 名），mTurboGamer 配件指南（2026-09），遊戲內科技配件諧振值。詳見 <a href="https://github.com/kevin77688/survivor-io-progress/blob/main/meta-research.md">meta-research.md</a>。</p>
+</section>
+
 <style>
 .src{border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--ink-2)}
 .src h2{font:700 14px var(--f-body);color:var(--ink);margin-bottom:6px}
@@ -462,7 +504,7 @@ function levelsAt(i,v){var L=[];for(var k=0;k<67;k++)L[k]=0;for(var s=0;s<=i;s++
   }
   function closeSheet(){selected=null;$("sheet").hidden=true}
   function showTab(){
-    var t=location.hash.slice(1);if(["skills","gear","talents"].indexOf(t)<0)t="skills";
+    var t=location.hash.slice(1);if(["skills","gear","talents","echo"].indexOf(t)<0)t="skills";
     document.querySelectorAll(".view").forEach(function(v){v.classList.toggle("on",v.dataset.view===t)});
     document.querySelectorAll(".tabs a").forEach(function(a){if(a.dataset.tab===t)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
     if(t!=="talents")closeSheet();
