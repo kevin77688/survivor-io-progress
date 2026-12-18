@@ -91,118 +91,64 @@ main{flex:1;min-height:0;order:2;overflow-y:auto;-webkit-overflow-scrolling:touc
 <main id="scroller"><div class="wrap">
 
 <style>
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px}
-.sk{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
 .tile{width:56px;height:56px;border-radius:12px;display:grid;place-items:center;font-size:32px;color:#fff;border:2px solid #0b0f1c}
 .t-r{background:var(--red)}.t-g{background:#4f9a22}.t-b{background:var(--blue)}.t-n{background:var(--panel-2);color:var(--ink-2)}
-.sk-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
 .rank{font:600 13px var(--f-num);width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#231a00}
-.sk h3{font:700 16px var(--f-body)}
-.tag{margin-left:auto;font-size:11.500px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--ink-2);white-space:nowrap}
-.evo{font-size:13.500px;color:var(--ink-2);margin-top:2px}
-.evo b{color:var(--ink);font-weight:500}
-.need{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px;font-size:12.500px;color:var(--ink-3)}
-.chip{display:inline-flex;align-items:center;gap:5px;padding:2px 9px 2px 7px;border-radius:8px;background:var(--panel-2);color:var(--ink);font-size:13px}
-.chip .ic{font-size:15px;color:var(--accent)}
-.chip.none{color:var(--ink-2)}
-.share{margin-top:9px;font:500 11.500px var(--f-num);color:var(--ink-3);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}
-.share i{display:block;height:6px;border-radius:3px;background:var(--panel-2);position:relative;overflow:hidden}
-.share i::after{content:"";position:absolute;inset:0 auto 0 0;width:calc(var(--p)*3.300%);background:var(--accent);border-radius:3px}
-.note{font-size:13px;color:var(--ink-2);margin-top:8px}
-.plist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:8px}
-.prow{display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;align-items:center;padding:9px 12px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
-.prow .tile{width:40px;height:40px;font-size:22px;border-radius:9px}
-.prow b{font-weight:500}.prow span{display:block;font-size:12.500px;color:var(--ink-2)}
-.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:6px;max-width:66ch}
-.steps li{counter-increment:s;display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;font-size:14px}
-.steps li::before{content:counter(s);font:600 13px var(--f-num);color:var(--accent);border:1px solid var(--line);border-radius:6px;height:24px;display:grid;place-items:center}
 .fine{font-size:12.500px;color:var(--ink-3);margin-top:12px;max-width:66ch}
+.recs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
+.rec{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;background:var(--panel);border:1px solid var(--line);border-radius:11px}
+.rec-ic{width:48px;height:48px;border-radius:11px;overflow:hidden}
+.rec h3{font:700 15px var(--f-body);margin:0}
+.rec .rec-p{display:flex;align-items:center;gap:5px;font-size:13px;color:var(--ink-2);margin-top:2px}
+.rec .rec-p img{width:24px;height:24px;border-radius:5px}
+.rec .rank{position:relative;top:-1px}
+.tag{font-size:11.500px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--ink-2);white-space:nowrap;align-self:start}
+.pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px}
+.pair{display:flex;align-items:center;gap:8px;padding:9px 12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;font-size:13px}
+.pair-s,.pair-p{display:flex;align-items:center;gap:6px;min-width:0}
+.pair-s img,.pair-p img{width:34px;height:34px;border-radius:8px;flex:none}
+.pair-s span,.pair-p span{font-size:12.5px;line-height:1.3}
+.pair-arr{color:var(--accent);font:700 16px var(--f-num);flex:none}
+.pair.warn{border-color:var(--red);border-style:dashed}
+.pair .warn-tag{font-size:10px;padding:0 5px;border-radius:4px;background:var(--red);color:#fff;flex:none;line-height:1.6}
+.pair.merge .pair-arr{color:var(--green)}
+.pair.merge{border-color:color-mix(in srgb,var(--green) 40%,var(--line))}
 </style>
 <section class="view on" id="skills" data-view="skills">
   <h2>建議技能</h2>
-  <p class="lead">主動技能升到 5 星，再拿到對應的被動 1 星，就能合成超武。先把下面 5 組湊齊，無人機合體後空出來的那一格再補彈性技能。</p>
-  <div class="cards">
-    <article class="sk">
-      <div class="tile t-r"><img class="game-icon" src="img/kunai.webp" alt="苦無"></div>
-      <div>
-        <div class="sk-top"><span class="rank">1</span><h3>苦無 <small>Kunai</small></h3><span class="tag">主武器 · 打 Boss</span></div>
-        <p class="evo">超武：<b>幽靈手裏劍</b> <small>Spirit Shuriken</small></p>
-        <div class="need">需要被動 <span class="chip"><img class="game-icon" src="img/sports-shoes.webp" alt="" style="width:15px;height:15px;border-radius:3px">球鞋</span></div>
-        <div class="share" style="--p:15.1"><i></i>樣本傷害 15.1%</div>
-        <p class="note">自動索敵，邊走位邊輸出。開局先把它衝到超武。逃離模式的攻略寫配球鞋；主線模式是配甲賀忍法帖，局內看到哪個能合就拿哪個。</p>
-      </div>
-    </article>
-    <article class="sk">
-      <div class="tile t-b"><img class="game-icon" src="img/drone.webp" alt="無人機"></div>
-      <div>
-        <div class="sk-top"><span class="rank">2</span><h3>A 型 + B 型無人機 <small>Drone</small></h3><span class="tag">清怪主力</span></div>
-        <p class="evo">超武：<b>毀滅者</b> <small>Destroyer</small></p>
-        <div class="need">需要被動 <span class="chip none">不用，兩台都升到 5 星</span></div>
-        <div class="share" style="--p:30.2"><i></i>樣本傷害 30.2%</div>
-        <p class="note">兩台各占一格，合體後空出一格。樣本裡傷害佔比最高。</p>
-      </div>
-    </article>
-    <article class="sk">
-      <div class="tile t-b"><img class="game-icon" src="img/lightning-emitter.webp" alt="雷電發射器"></div>
-      <div>
-        <div class="sk-top"><span class="rank">3</span><h3>雷電發射器 <small>Lightning Emitter</small></h3><span class="tag">範圍 + Boss</span></div>
-        <p class="evo">超武：<b>Supercell</b></p>
-        <div class="need">需要被動 <span class="chip"><img class="game-icon" src="img/energy-cube.webp" alt="" style="width:15px;height:15px;border-radius:3px">冷卻（能量塊）</span></div>
-        <div class="share" style="--p:24.5"><i></i>樣本傷害 24.5%</div>
-        <p class="note">隨機落雷必中，清怪和打 Boss 都吃得到。能量塊的冷卻縮減其他技能也受益。</p>
-      </div>
-    </article>
-    <article class="sk">
-      <div class="tile t-r"><img class="game-icon" src="img/drill-shot.webp" alt="鑽頭彈"></div>
-      <div>
-        <div class="sk-top"><span class="rank">4</span><h3>鑽頭彈 <small>Drill Shot</small></h3><span class="tag">打 Boss</span></div>
-        <p class="evo">超武：<b>哨箭</b> <small>Whistling Arrow</small></p>
-        <div class="need">需要被動 <span class="chip"><img class="game-icon" src="img/ammo-thruster.webp" alt="" style="width:15px;height:15px;border-radius:3px">推進器（彈藥推進器）</span></div>
-        <div class="share" style="--p:20.8"><i></i>樣本傷害 20.8%</div>
-        <p class="note">超武後會自動追著單一目標打。護盾流攻略把它列為 Boss 戰必選，進 Boss 前要合出來。</p>
-      </div>
-    </article>
-    <article class="sk">
-      <div class="tile t-g"><img class="game-icon" src="img/guardian.webp" alt="守衛者"></div>
-      <div>
-        <div class="sk-top"><span class="rank">5</span><h3>守衛者（轉盤）<small>Guardian</small></h3><span class="tag">防禦</span></div>
-        <p class="evo">超武：<b>捍衛者</b> <small>Defender</small></p>
-        <div class="need">需要被動 <span class="chip"><img class="game-icon" src="img/exo-bracer.webp" alt="" style="width:15px;height:15px;border-radius:3px">持續時間（外骨骼臂甲）</span></div>
-        <p class="note">擋子彈、把小怪推開。滿盾流的傷害靠護盾和滿血撐著，被打越少越穩。攻略也建議夢魘難度帶它。</p>
-      </div>
-    </article>
-    <article class="sk">
-      <div class="tile t-n"><img class="game-icon" src="img/soccer-ball.webp" alt="足球"></div>
-      <div>
-        <div class="sk-top"><span class="rank">6</span><h3>彈性格：足球 <small>Soccer Ball</small></h3><span class="tag">補位</span></div>
-        <p class="evo">超武：<b>量子球</b> <small>Quantum Ball</small></p>
-        <div class="need">需要被動 <span class="chip"><img class="game-icon" src="img/sports-shoes.webp" alt="" style="width:15px;height:15px;border-radius:3px">球鞋（和苦無共用）</span></div>
-        <div class="share" style="--p:7.5"><i></i>樣本傷害 7.5%</div>
-        <p class="note">不用多占被動格。也可以換燃燒瓶（配「範圍」被動，有攻略說逃離裡可以直接合成），但它在樣本裡只佔 1.9%。</p>
-      </div>
-    </article>
+  <p class="lead">主動 5 星 + 被動 1 星 = 超武。先湊齊下面 5 組，無人機合體空出的格子補足球。</p>
+  <div class="recs">
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/kunai.webp" alt="苦無"></div><div><h3><span class="rank">1</span> 苦無</h3><div class="rec-p"><img class="game-icon" src="img/sports-shoes.webp" alt="">球鞋</div></div><span class="tag">主武器</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/drone.webp" alt="無人機"></div><div><h3><span class="rank">2</span> A + B 無人機</h3><div class="rec-p">兩台互合，不需被動</div></div><span class="tag">清怪主力</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/lightning-emitter.webp" alt="雷電發射器"></div><div><h3><span class="rank">3</span> 雷電發射器</h3><div class="rec-p"><img class="game-icon" src="img/energy-cube.webp" alt="">能量塊</div></div><span class="tag">範圍</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/drill-shot.webp" alt="鑽頭彈"></div><div><h3><span class="rank">4</span> 鑽頭彈</h3><div class="rec-p"><img class="game-icon" src="img/ammo-thruster.webp" alt="">推進器</div></div><span class="tag">打 Boss</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/guardian.webp" alt="守衛者"></div><div><h3><span class="rank">5</span> 守衛者</h3><div class="rec-p"><img class="game-icon" src="img/exo-bracer.webp" alt="">外骨骼臂甲</div></div><span class="tag">防禦</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/soccer-ball.webp" alt="足球"></div><div><h3><span class="rank">6</span> 足球</h3><div class="rec-p"><img class="game-icon" src="img/sports-shoes.webp" alt="">球鞋（共用）</div></div><span class="tag">補位</span></div>
   </div>
 
-  <h3 class="sub">被動格怎麼排</h3>
-  <div class="plist">
-    <div class="prow"><div class="tile t-n"><img class="game-icon" src="img/sports-shoes.webp" alt="球鞋"></div><div><b>球鞋</b> <small>Sports Shoes</small><span>苦無、足球的超武條件，一格抵兩個</span></div></div>
-    <div class="prow"><div class="tile t-n"><img class="game-icon" src="img/energy-cube.webp" alt="能量塊"></div><div><b>冷卻 · 能量塊</b> <small>Energy Cube</small><span>雷電的超武條件</span></div></div>
-    <div class="prow"><div class="tile t-n"><img class="game-icon" src="img/ammo-thruster.webp" alt="推進器"></div><div><b>推進器 · 彈藥推進器</b> <small>Ammo Thruster</small><span>鑽頭彈的超武條件</span></div></div>
-    <div class="prow"><div class="tile t-n"><img class="game-icon" src="img/exo-bracer.webp" alt="外骨骼臂甲"></div><div><b>持續時間 · 外骨骼臂甲</b> <small>Exo-Bracer</small><span>守衛者的超武條件</span></div></div>
-    <div class="prow"><div class="tile t-n"><img class="game-icon" src="img/fitness-guide.webp" alt="健身指南"></div><div><b>血量 · 健身指南</b> <small>Fitness Guide</small><span>剩下的格子。滿血流血量越厚越好維持</span></div></div>
-    <div class="prow"><div class="tile t-n"><img class="game-icon" src="img/he-fuel.webp" alt="高爆燃料"></div><div><b>範圍 · 高爆燃料</b> <small>HE Fuel</small><span>剩下的格子。換燃燒瓶或導彈時才是必要條件</span></div></div>
+  <h3 class="sub">超武合成配對表</h3>
+  <p style="font-size:13px;color:var(--ink-2);margin-bottom:10px">主動技能 5 星 + 對應被動 1 星 → 超武。<span style="color:var(--red)">紅虛線</span> = 配方曾經改過，請以遊戲內為準。<span style="color:var(--green)">綠框</span> = 兩個主動技能互合。</p>
+  <div class="pairs">
+    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/kunai.webp" alt=""><span>苦無</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/sports-shoes.webp" alt=""><span>球鞋</span></div></div>
+    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/lightning-emitter.webp" alt=""><span>雷電發射器</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/energy-cube.webp" alt=""><span>能量塊</span></div></div>
+    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/drill-shot.webp" alt=""><span>鑽頭彈</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/ammo-thruster.webp" alt=""><span>推進器</span></div></div>
+    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/guardian.webp" alt=""><span>守衛者</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/exo-bracer.webp" alt=""><span>外骨骼臂甲</span></div></div>
+    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/soccer-ball.webp" alt=""><span>足球</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/sports-shoes.webp" alt=""><span>球鞋</span></div></div>
+    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/laser-launcher.webp" alt=""><span>鐳射控制器</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/energy-cube.webp" alt=""><span>能量塊</span></div></div>
+    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/rpg.webp" alt=""><span>導彈</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/he-fuel.webp" alt=""><span>高爆燃料</span></div></div>
+    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/durian.webp" alt=""><span>榴蓮</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/he-fuel.webp" alt=""><span>高爆燃料</span></div></div>
+    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/molotov.webp" alt=""><span>燃燒瓶</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/oil-bond.webp" alt=""><span>油桶</span></div></div>
+    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/brick.webp" alt=""><span>磚頭</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/fitness-guide.webp" alt=""><span>健身指南</span></div></div>
+    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/forcefield.webp" alt=""><span>力場</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/energy-drink.webp" alt=""><span>功能飲料</span></div></div>
+    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/moonshade-slash.webp" alt=""><span>月影斬</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/ronin-oyoroi.webp" alt=""><span>浪人鎧甲</span></div></div>
+    <div class="pair warn"><div class="pair-s"><img class="game-icon" src="img/boomerang.webp" alt=""><span>迴力鏢</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/hi-power-magnet.webp" alt=""><span>高能磁鐵</span></div><span class="warn-tag">改過</span></div>
+    <div class="pair warn"><div class="pair-s"><img class="game-icon" src="img/sword-of-disorder.webp" alt=""><span>蛇劍</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/exo-bracer.webp" alt=""><span>外骨骼臂甲</span></div><span class="warn-tag">改過</span></div>
+    <div class="pair warn"><div class="pair-s"><img class="game-icon" src="img/baseball-bat.webp" alt=""><span>球棒</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/fitness-guide.webp" alt=""><span>健身指南</span></div><span class="warn-tag">改過</span></div>
+    <div class="pair merge"><div class="pair-s"><img class="game-icon" src="img/drone.webp" alt=""><span>A 型無人機</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/drone.webp" alt=""><span>B 型無人機</span></div></div>
+    <div class="pair merge"><div class="pair-s"><img class="game-icon" src="img/modular-mine.webp" alt=""><span>地雷</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/molotov.webp" alt=""><span>燃燒瓶</span></div></div>
+    <div class="pair merge"><div class="pair-s"><img class="game-icon" src="img/modular-mine.webp" alt=""><span>地雷</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/lightning-emitter.webp" alt=""><span>雷電發射器</span></div></div>
   </div>
-
-  <h3 class="sub">局內拿技能的順序</h3>
-  <ol class="steps">
-    <li>苦無升滿，同時拿 1 星球鞋，合出幽靈手裏劍。</li>
-    <li>A 型、B 型無人機一起升，清怪速度先拉起來。</li>
-    <li>雷電 + 能量塊。</li>
-    <li>守衛者 + 外骨骼臂甲，把站位穩住。</li>
-    <li>打 Boss 前把鑽頭彈 + 推進器合成哨箭。</li>
-    <li>無人機合體後空出的那格補足球。被動只要 1 星就能合，剩下的星數留給主動。</li>
-  </ol>
-  <p class="fine">樣本傷害是 OP Retreat 計算器網站公布的單場統計，只能看出大概的輕重，不代表每一場都一樣。</p>
+  <p class="fine">配方來自 survivorio.fandom.com wiki，球棒、蛇劍、迴力鏢的配方曾更新過，請以遊戲內顯示為準。</p>
 </section>
 
 <style>
