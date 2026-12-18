@@ -103,14 +103,12 @@ main{flex:1;min-height:0;order:2;overflow-y:auto;-webkit-overflow-scrolling:touc
 .rec .rec-p img{width:24px;height:24px;border-radius:5px}
 .rec .rank{position:relative;top:-1px}
 .tag{font-size:11.500px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--ink-2);white-space:nowrap;align-self:start}
-.pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px}
-.pair{display:flex;align-items:center;gap:8px;padding:9px 12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;font-size:13px}
-.pair-s,.pair-p{display:flex;align-items:center;gap:6px;min-width:0}
-.pair-s img,.pair-p img{width:34px;height:34px;border-radius:8px;flex:none}
-.pair-s span,.pair-p span{font-size:12.5px;line-height:1.3}
-.pair-arr{color:var(--accent);font:700 16px var(--f-num);flex:none}
+.pairs{display:flex;flex-wrap:wrap;gap:8px}
+.pair{display:flex;align-items:center;gap:6px;padding:8px 10px;background:var(--panel);border:1px solid var(--line);border-radius:10px;position:relative}
+.pair img{width:44px;height:44px;border-radius:10px;flex:none}
+.pair-arr{color:var(--accent);font:700 18px var(--f-num);flex:none}
 .pair.warn{border-color:var(--red);border-style:dashed}
-.pair .warn-tag{font-size:10px;padding:0 5px;border-radius:4px;background:var(--red);color:#fff;flex:none;line-height:1.6}
+.pair .warn-tag{position:absolute;top:-7px;right:-4px;font-size:9px;padding:0 5px;border-radius:4px;background:var(--red);color:#fff;line-height:1.7}
 .pair.merge .pair-arr{color:var(--green)}
 .pair.merge{border-color:color-mix(in srgb,var(--green) 40%,var(--line))}
 </style>
@@ -129,24 +127,24 @@ main{flex:1;min-height:0;order:2;overflow-y:auto;-webkit-overflow-scrolling:touc
   <h3 class="sub">超武合成配對表</h3>
   <p style="font-size:13px;color:var(--ink-2);margin-bottom:10px">主動技能 5 星 + 對應被動 1 星 → 超武。<span style="color:var(--red)">紅虛線</span> = 配方曾經改過，請以遊戲內為準。<span style="color:var(--green)">綠框</span> = 兩個主動技能互合。</p>
   <div class="pairs">
-    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/kunai.webp" alt=""><span>苦無</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/sports-shoes.webp" alt=""><span>球鞋</span></div></div>
-    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/lightning-emitter.webp" alt=""><span>雷電發射器</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/energy-cube.webp" alt=""><span>能量塊</span></div></div>
-    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/drill-shot.webp" alt=""><span>鑽頭彈</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/ammo-thruster.webp" alt=""><span>推進器</span></div></div>
-    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/guardian.webp" alt=""><span>守衛者</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/exo-bracer.webp" alt=""><span>外骨骼臂甲</span></div></div>
-    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/soccer-ball.webp" alt=""><span>足球</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/sports-shoes.webp" alt=""><span>球鞋</span></div></div>
-    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/laser-launcher.webp" alt=""><span>鐳射控制器</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/energy-cube.webp" alt=""><span>能量塊</span></div></div>
-    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/rpg.webp" alt=""><span>導彈</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/he-fuel.webp" alt=""><span>高爆燃料</span></div></div>
-    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/durian.webp" alt=""><span>榴蓮</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/he-fuel.webp" alt=""><span>高爆燃料</span></div></div>
-    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/molotov.webp" alt=""><span>燃燒瓶</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/oil-bond.webp" alt=""><span>油桶</span></div></div>
-    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/brick.webp" alt=""><span>磚頭</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/fitness-guide.webp" alt=""><span>健身指南</span></div></div>
-    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/forcefield.webp" alt=""><span>力場</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/energy-drink.webp" alt=""><span>功能飲料</span></div></div>
-    <div class="pair"><div class="pair-s"><img class="game-icon" src="img/moonshade-slash.webp" alt=""><span>月影斬</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/ronin-oyoroi.webp" alt=""><span>浪人鎧甲</span></div></div>
-    <div class="pair warn"><div class="pair-s"><img class="game-icon" src="img/boomerang.webp" alt=""><span>迴力鏢</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/energy-drink.webp" alt=""><span>功能飲料</span></div><span class="warn-tag">改過</span></div>
-    <div class="pair warn"><div class="pair-s"><img class="game-icon" src="img/sword-of-disorder.webp" alt=""><span>蛇劍</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/ammo-thruster.webp" alt=""><span>推進器</span></div><span class="warn-tag">改過</span></div>
-    <div class="pair warn"><div class="pair-s"><img class="game-icon" src="img/baseball-bat.webp" alt=""><span>球棒</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/fitness-guide.webp" alt=""><span>健身指南</span></div><span class="warn-tag">改過</span></div>
-    <div class="pair merge"><div class="pair-s"><img class="game-icon" src="img/drone.webp" alt=""><span>A 型無人機</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/drone.webp" alt=""><span>B 型無人機</span></div></div>
-    <div class="pair merge"><div class="pair-s"><img class="game-icon" src="img/modular-mine.webp" alt=""><span>地雷</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/molotov.webp" alt=""><span>燃燒瓶</span></div></div>
-    <div class="pair merge"><div class="pair-s"><img class="game-icon" src="img/modular-mine.webp" alt=""><span>地雷</span></div><span class="pair-arr">+</span><div class="pair-p"><img class="game-icon" src="img/lightning-emitter.webp" alt=""><span>雷電發射器</span></div></div>
+    <div class="pair"><img class="game-icon" src="img/kunai.webp" alt="苦無" title="苦無"><span class="pair-arr">+</span><img class="game-icon" src="img/sports-shoes.webp" alt="球鞋" title="球鞋"></div>
+    <div class="pair"><img class="game-icon" src="img/lightning-emitter.webp" alt="雷電發射器" title="雷電發射器"><span class="pair-arr">+</span><img class="game-icon" src="img/energy-cube.webp" alt="能量塊" title="能量塊"></div>
+    <div class="pair"><img class="game-icon" src="img/drill-shot.webp" alt="鑽頭彈" title="鑽頭彈"><span class="pair-arr">+</span><img class="game-icon" src="img/ammo-thruster.webp" alt="推進器" title="推進器"></div>
+    <div class="pair"><img class="game-icon" src="img/guardian.webp" alt="守衛者" title="守衛者"><span class="pair-arr">+</span><img class="game-icon" src="img/exo-bracer.webp" alt="外骨骼臂甲" title="外骨骼臂甲"></div>
+    <div class="pair"><img class="game-icon" src="img/soccer-ball.webp" alt="足球" title="足球"><span class="pair-arr">+</span><img class="game-icon" src="img/sports-shoes.webp" alt="球鞋" title="球鞋"></div>
+    <div class="pair"><img class="game-icon" src="img/laser-launcher.webp" alt="鐳射控制器" title="鐳射控制器"><span class="pair-arr">+</span><img class="game-icon" src="img/energy-cube.webp" alt="能量塊" title="能量塊"></div>
+    <div class="pair"><img class="game-icon" src="img/rpg.webp" alt="導彈" title="導彈"><span class="pair-arr">+</span><img class="game-icon" src="img/he-fuel.webp" alt="高爆燃料" title="高爆燃料"></div>
+    <div class="pair"><img class="game-icon" src="img/durian.webp" alt="榴蓮" title="榴蓮"><span class="pair-arr">+</span><img class="game-icon" src="img/he-fuel.webp" alt="高爆燃料" title="高爆燃料"></div>
+    <div class="pair"><img class="game-icon" src="img/molotov.webp" alt="燃燒瓶" title="燃燒瓶"><span class="pair-arr">+</span><img class="game-icon" src="img/oil-bond.webp" alt="油桶" title="油桶"></div>
+    <div class="pair"><img class="game-icon" src="img/brick.webp" alt="磚頭" title="磚頭"><span class="pair-arr">+</span><img class="game-icon" src="img/fitness-guide.webp" alt="健身指南" title="健身指南"></div>
+    <div class="pair"><img class="game-icon" src="img/forcefield.webp" alt="力場" title="力場"><span class="pair-arr">+</span><img class="game-icon" src="img/energy-drink.webp" alt="功能飲料" title="功能飲料"></div>
+    <div class="pair"><img class="game-icon" src="img/moonshade-slash.webp" alt="月影斬" title="月影斬"><span class="pair-arr">+</span><img class="game-icon" src="img/ronin-oyoroi.webp" alt="浪人鎧甲" title="浪人鎧甲"></div>
+    <div class="pair warn"><img class="game-icon" src="img/boomerang.webp" alt="迴力鏢" title="迴力鏢"><span class="pair-arr">+</span><img class="game-icon" src="img/energy-drink.webp" alt="功能飲料" title="功能飲料"><span class="warn-tag">改過</span></div>
+    <div class="pair warn"><img class="game-icon" src="img/sword-of-disorder.webp" alt="蛇劍" title="蛇劍"><span class="pair-arr">+</span><img class="game-icon" src="img/ammo-thruster.webp" alt="推進器" title="推進器"><span class="warn-tag">改過</span></div>
+    <div class="pair warn"><img class="game-icon" src="img/baseball-bat.webp" alt="球棒" title="球棒"><span class="pair-arr">+</span><img class="game-icon" src="img/fitness-guide.webp" alt="健身指南" title="健身指南"><span class="warn-tag">改過</span></div>
+    <div class="pair merge"><img class="game-icon" src="img/drone.webp" alt="A 型無人機" title="A 型無人機"><span class="pair-arr">+</span><img class="game-icon" src="img/drone.webp" alt="B 型無人機" title="B 型無人機"></div>
+    <div class="pair merge"><img class="game-icon" src="img/modular-mine.webp" alt="地雷" title="地雷"><span class="pair-arr">+</span><img class="game-icon" src="img/molotov.webp" alt="燃燒瓶" title="燃燒瓶"></div>
+    <div class="pair merge"><img class="game-icon" src="img/modular-mine.webp" alt="地雷" title="地雷"><span class="pair-arr">+</span><img class="game-icon" src="img/lightning-emitter.webp" alt="雷電發射器" title="雷電發射器"></div>
   </div>
   <p class="fine">配方來自 survivorio.fandom.com wiki，球棒、蛇劍、迴力鏢的配方曾更新過，請以遊戲內顯示為準。</p>
 </section>
