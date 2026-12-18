@@ -312,7 +312,7 @@ main{flex:1;min-height:0;order:2;overflow-y:auto;-webkit-overflow-scrolling:touc
 
 <section class="view" id="echo" data-view="echo">
   <h2>末世迴響 技能選擇</h2>
-  <p class="lead">雙絕槍（創星破滅）佔 2 格武器欄，剩 4 格選技能。月殤護手被動觸發不佔欄位，但貢獻全隊 27–40% 傷害。下面是排行榜歸納的技能優先度，能選越前面的越好。</p>
+  <p class="lead">雙絕槍（創星破滅）佔 2 格武器欄，剩 4 格選技能。E1 後雙絕槍技能開局 Lv3，只要選 5 次就能進化（原本 9 次），省下的次數拿去升無人機。月殤護手被動觸發不佔欄位，但貢獻全隊 27–40% 傷害。下面是排行榜＋攻略歸納的技能優先度。</p>
 
   <h3 class="sub">主動技能（從高到低）</h3>
   <div class="recs">
@@ -321,9 +321,9 @@ main{flex:1;min-height:0;order:2;overflow-y:auto;-webkit-overflow-scrolling:touc
     <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/molotov.webp" alt="燃燒瓶"></div><div><h3><span class="rank">3</span> 燃燒瓶</h3><div class="rec-p"><img class="game-icon" src="img/oil-bond.webp" alt="">油桶 → 噴油器（觸發重傷＋易傷）</div></div><span class="tag">核心</span></div>
     <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/drill-shot.webp" alt="鑽頭彈"></div><div><h3><span class="rank">4</span> 鑽頭彈</h3><div class="rec-p"><img class="game-icon" src="img/ammo-thruster.webp" alt="">推進器 → 冰火哨箭（諧振 1080）</div></div><span class="tag">替補</span></div>
     <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/lightning-emitter.webp" alt="雷電"></div><div><h3><span class="rank">5</span> 雷電發射器</h3><div class="rec-p"><img class="game-icon" src="img/energy-cube.webp" alt="">能量塊 → 渦旋狂雷（諧振 900）</div></div><span class="tag">替補</span></div>
-    <div class="rec"><div class="rec-ic" style="background:var(--panel-2);display:grid;place-items:center;border-radius:11px"><svg class="ic" style="font-size:28px;color:var(--ink-2)"><use href="#i-ball"/></svg></div><div><h3><span class="rank">6</span> 足球</h3><div class="rec-p"><img class="game-icon" src="img/sports-shoes.webp" alt="">球鞋 → 量子球（諧振 900）</div></div><span class="tag">替補</span></div>
-    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/rpg.webp" alt="RPG"></div><div><h3><span class="rank">7</span> RPG</h3><div class="rec-p"><img class="game-icon" src="img/he-fuel.webp" alt="">高爆燃料 → 追蹤飛彈</div></div><span class="tag">下位</span></div>
-    <div class="rec"><div class="rec-ic" style="background:var(--panel-2);display:grid;place-items:center;border-radius:11px"><svg class="ic" style="font-size:28px;color:var(--ink-2)"><use href="#i-thrust"/></svg></div><div><h3><span class="rank">8</span> 躍遷浮游砲</h3><div class="rec-p">不需被動，晉級線附近有人帶</div></div><span class="tag">下位</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/rpg.webp" alt="RPG"></div><div><h3><span class="rank">6</span> RPG</h3><div class="rec-p"><img class="game-icon" src="img/he-fuel.webp" alt="">高爆燃料 → 追蹤飛彈</div></div><span class="tag">替補</span></div>
+    <div class="rec"><div class="rec-ic" style="background:var(--panel-2);display:grid;place-items:center;border-radius:11px"><svg class="ic" style="font-size:28px;color:var(--ink-2)"><use href="#i-thrust"/></svg></div><div><h3><span class="rank">7</span> 躍遷浮游砲</h3><div class="rec-p">不需被動，晉級線附近有人帶</div></div><span class="tag">替補</span></div>
+    <div class="rec"><div class="rec-ic" style="background:var(--panel-2);display:grid;place-items:center;border-radius:11px"><svg class="ic" style="font-size:28px;color:var(--ink-2)"><use href="#i-ball"/></svg></div><div><h3><span class="rank">8</span> 足球</h3><div class="rec-p"><img class="game-icon" src="img/sports-shoes.webp" alt="">球鞋 → 量子球（B 級，排行榜沒人帶）</div></div><span class="tag">下位</span></div>
     <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/modular-mine.webp" alt="地雷"></div><div><h3><span class="rank">9</span> 地雷</h3><div class="rec-p">和燃燒瓶或雷電合成組合雷</div></div><span class="tag">下位</span></div>
     <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/guardian.webp" alt="守衛者"></div><div><h3><span class="rank">10</span> 守衛者</h3><div class="rec-p"><img class="game-icon" src="img/exo-bracer.webp" alt="">外骨骼臂甲 → 不死護衛</div></div><span class="tag">不建議</span></div>
   </div>
@@ -331,12 +331,11 @@ main{flex:1;min-height:0;order:2;overflow-y:auto;-webkit-overflow-scrolling:touc
   <h3 class="sub">被動技能（從高到低）</h3>
   <div class="recs">
     <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/energy-cube.webp" alt="能量塊"></div><div><h3><span class="rank">1</span> 能量塊</h3><div class="rec-p">進化雷射＋雷電，一個被動帶兩把超武</div></div><span class="tag">最優先</span></div>
-    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/hi-power-bullet.webp" alt="強力彈頭"></div><div><h3><span class="rank">2</span> 強力彈頭</h3><div class="rec-p">直接增加武器傷害 50%</div></div><span class="tag">核心</span></div>
-    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/oil-bond.webp" alt="油桶"></div><div><h3><span class="rank">3</span> 油桶</h3><div class="rec-p">進化燃燒瓶 → 噴油器</div></div><span class="tag">核心</span></div>
-    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/ammo-thruster.webp" alt="推進器"></div><div><h3><span class="rank">4</span> 推進器</h3><div class="rec-p">進化鑽頭彈 → 冰火哨箭</div></div><span class="tag">替補</span></div>
-    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/sports-shoes.webp" alt="球鞋"></div><div><h3><span class="rank">5</span> 球鞋</h3><div class="rec-p">進化足球 → 量子球</div></div><span class="tag">替補</span></div>
-    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/he-fuel.webp" alt="高爆燃料"></div><div><h3><span class="rank">6</span> 高爆燃料</h3><div class="rec-p">進化 RPG → 追蹤飛彈</div></div><span class="tag">下位</span></div>
-    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/exo-bracer.webp" alt="外骨骼臂甲"></div><div><h3><span class="rank">7</span> 外骨骼臂甲</h3><div class="rec-p">進化守衛者 → 不死護衛</div></div><span class="tag">不建議</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/oil-bond.webp" alt="油桶"></div><div><h3><span class="rank">2</span> 油桶</h3><div class="rec-p">進化燃燒瓶 → 噴油器</div></div><span class="tag">核心</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/ammo-thruster.webp" alt="推進器"></div><div><h3><span class="rank">3</span> 推進器</h3><div class="rec-p">進化鑽頭彈 → 冰火哨箭</div></div><span class="tag">核心</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/he-fuel.webp" alt="高爆燃料"></div><div><h3><span class="rank">4</span> 高爆燃料</h3><div class="rec-p">進化 RPG → 追蹤飛彈</div></div><span class="tag">替補</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/sports-shoes.webp" alt="球鞋"></div><div><h3><span class="rank">5</span> 球鞋</h3><div class="rec-p">進化足球 → 量子球（B 級，排行榜沒人帶）</div></div><span class="tag">下位</span></div>
+    <div class="rec"><div class="rec-ic"><img class="game-icon" src="img/exo-bracer.webp" alt="外骨骼臂甲"></div><div><h3><span class="rank">6</span> 外骨骼臂甲</h3><div class="rec-p">進化守衛者 → 不死護衛</div></div><span class="tag">不建議</span></div>
   </div>
 
   <h3 class="sub">你的裝備自帶的增傷</h3>
@@ -348,7 +347,7 @@ main{flex:1;min-height:0;order:2;overflow-y:auto;-webkit-overflow-scrolling:touc
     <div class="rec"><div class="rec-ic" style="background:var(--accent);display:grid;place-items:center;border-radius:11px"><span style="font-size:16px;font-weight:700;color:#231a00">易</span></div><div><h3>易傷</h3><div class="rec-p">來自金色特工同調 Lv.3</div></div></div>
   </div>
 
-  <p class="fine">排序依據：2026-11-27 Ender's Echo Elite III 排行榜（前三名＋晉級線附近第 19–23 名），mTurboGamer 配件指南（2026-09），遊戲內科技配件諧振值；2026-12-18 再對照 Game8（2026-12-14 更新）與 mTurboGamer 各篇，無人機第一、能量塊第一兩點一致。詳見 <a href="https://github.com/kevin77688/survivor-io-progress/blob/main/meta-research.md">meta-research.md</a>。</p>
+  <p class="fine">排序依據：2026-11-27 Ender's Echo Elite III 排行榜（前三名＋晉級線附近第 19–23 名）＋ 2026-12-18 深度研究（17 來源、25 條驗證）。強力彈頭驗證 0-3 已移除；足球配件 B 級且排行榜 8 人都沒帶，降為下位。詳見 <a href="https://github.com/kevin77688/survivor-io-progress/blob/main/meta-research.md">meta-research.md</a>。</p>
 </section>
 
 <style>
